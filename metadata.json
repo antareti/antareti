@@ -1,0 +1,5 @@
+{
+  "name": "AI Outfit Changer",
+  "description": "An application that allows users to upload an image and change the clothing on a person using AI.",
+  "requestFramePermissions": []
+}
